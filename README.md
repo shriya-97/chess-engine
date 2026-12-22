@@ -1,6 +1,8 @@
 # Chess Engine in C++
 
-A chess game written in C++ with its own engine. Play against the computer in a graphical window, or play two-player in the terminal.
+A chess game written in C++ with its own engine. Play against the computer in a graphical window, or play two-player in the terminal. 
+
+![Chess engine windo](Screenshot.png)
 
 ## Features
 - Full chess rules, including castling, en passant, promotion, check, checkmate and stalemate
